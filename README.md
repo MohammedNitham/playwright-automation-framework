@@ -1,6 +1,6 @@
 # Playwright Test Automation Framework
 
-[![Playwright Tests](https://github.com/wiki420/playwright-automation-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/wiki420/playwright-automation-framework/actions/workflows/playwright.yml)
+[![Playwright Tests](https://github.com/MohammedNitham/playwright-automation-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/MohammedNitham/playwright-automation-framework/actions/workflows/playwright.yml)
 
 End-to-end test automation framework for the [Sauce Demo](https://www.saucedemo.com/) web shop, built with **Playwright**, **TypeScript** and the **Page Object Model**. It covers the core customer journey (authentication, product browsing, cart and checkout) and runs cross-browser in Chromium, Firefox and WebKit, locally and in GitHub Actions.
 
@@ -144,7 +144,7 @@ playwright-automation-framework/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/wiki420/playwright-automation-framework.git
+git clone https://github.com/MohammedNitham/playwright-automation-framework.git
 cd playwright-automation-framework
 
 # 2. Install dependencies (exact versions from package-lock.json)
